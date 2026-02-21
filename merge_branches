@@ -1,0 +1,9 @@
+﻿$ git checkout main
+Switched to branch 'main' Your branch is up to date with 'origin/main'.
+
+$ git merge bug-fix-typo
+Updating ad95b0a..c4108b6 Fast-forward  README.md | 2 ++  1 file changed, 2 insertions(+)
+
+$ git push origin main
+To https://github.com/Anirudh-Krish/mcino-Introduction-to-Git-and-GitHub.git    ad95b0a..c4108b6  main -> main
+

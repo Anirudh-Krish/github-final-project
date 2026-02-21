@@ -1,0 +1,29 @@
+﻿curl -i -H "Authorization: token ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" https://api.github.com/repos/Anirudh-Krish/mcino-Introduction-to-Git-and-GitHub/pulls/1
+
+{
+  "url": "https://api.github.com/repos/Anirudh-Krish/mcino-Introduction-to-Git-and-GitHub/pulls/1",
+  "id": 3310578012,
+  "number": 1,
+  "title": "Fix: review and validate simple interest formula",
+  "state": "open",
+  "html_url": "https://github.com/Anirudh-Krish/mcino-Introduction-to-Git-and-GitHub/pull/1",
+  "head": {
+    "label": "Anirudh-Krish:bug-fix-revert",
+    "ref": "bug-fix-revert",
+    "repo": {
+      "full_name": "Anirudh-Krish/mcino-Introduction-to-Git-and-GitHub",
+      "fork": true,
+      "parent": {
+        "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+      }
+    }
+  },
+  "base": {
+    "label": "Anirudh-Krish:main",
+    "ref": "main",
+    "repo": {
+      "full_name": "Anirudh-Krish/mcino-Introduction-to-Git-and-GitHub"
+    }
+  }
+}
+
